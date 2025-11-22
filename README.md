@@ -15,7 +15,7 @@ It is a basic login/registration system using file handling in C++.
 - During login, the program checks if entered credentials match
 
 ## How to Run
-1. Install a C++ compiler (MinGW or g++).
+1. Install a C++ compiler (MinGW or g++ or vs code).
 2. Open terminal in the folder.
 3. Compile:
 g++ login.cpp -o login
